@@ -1,0 +1,13 @@
+# Blender 4.1.1 MTL File: 'None'
+# www.blender.org
+
+newmtl ac_stone
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 1
+map_Kd models/ac_stone_alb.png
+map_Ks ac_stone_Spm.png
+map_d models/ac_stone_alb.png
+map_Bump -bm 0.300000 ac_stone_Nrm.png

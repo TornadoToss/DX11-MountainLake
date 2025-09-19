@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <ProjectOutputs>
+    <ProjectOutput>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\Coursework.exe</FullPath>
+    </ProjectOutput>
+  </ProjectOutputs>
+  <ContentFiles>
+    <ContentFile>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\billboard_gs.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\billboard_ps.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\billboard_vs.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\boxblur_ps.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\depthoffield_ps.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\depth_ps.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\depth_vs.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\dilation_ps.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\pbr_ps.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\pbr_vs.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\position_ps.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\height_ds.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\height_hs.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\height_ps.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\height_vs.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\shadow_ps.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\texture_ps.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\texture_vs.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\shadow_vs.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\wave_ds.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\wave_hs.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\wave_ps.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\wave_vs.cso</FullPath>
+    </ContentFile>
+  </ContentFiles>
+  <SatelliteDlls />
+  <NonRecipeFileRefs />
+</Project>

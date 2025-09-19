@@ -1,0 +1,30 @@
+﻿  App1.cpp
+C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\Coursework\App1.h(123,29): warning C4305: 'initializing': truncation from 'double' to 'const float'
+  (compiling source file 'App1.cpp')
+  
+C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\Coursework\App1.h(123,35): warning C4305: 'initializing': truncation from 'double' to 'const float'
+  (compiling source file 'App1.cpp')
+  
+C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\Coursework\App1.cpp(29,150): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\Coursework\App1.cpp(29,129): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\Coursework\App1.cpp(60,46): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\Coursework\App1.cpp(60,34): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\Coursework\App1.cpp(86,19): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\Coursework\App1.cpp(89,19): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\Coursework\App1.cpp(197,12): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\Coursework\App1.cpp(319,13): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\Coursework\App1.cpp(374,12): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\Coursework\App1.cpp(512,50): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\Coursework\App1.cpp(512,44): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\Coursework\App1.cpp(514,54): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\Coursework\App1.cpp(514,48): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\Coursework\App1.cpp(548,64): warning C4305: 'argument': truncation from 'double' to 'float'
+  Generating code
+  2 of 1771 functions ( 0.1%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    29 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+DXFramework.lib(WICTextureLoader.obj) : warning LNK4099: PDB '' was not found with 'DXFramework.lib(WICTextureLoader.obj)' or at ''; linking object as if no debug info
+DXFramework.lib(DDSTextureLoader.obj) : warning LNK4099: PDB '' was not found with 'DXFramework.lib(DDSTextureLoader.obj)' or at ''; linking object as if no debug info
+DXFramework.lib(pch.obj) : warning LNK4099: PDB '' was not found with 'DXFramework.lib(pch.obj)' or at ''; linking object as if no debug info
+  Coursework.vcxproj -> C:\Users\ajpay\Documents\Actual Documents\C++\CMP301\Coursework\Coursework\x64\Release\Coursework.exe
